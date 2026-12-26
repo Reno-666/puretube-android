@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Rounded crimson badge -->
+    <path
+        android:fillColor="#FFFF2E4D"
+        android:pathData="M34,32 L74,32 C81.7,32 88,38.3 88,46 L88,62 C88,69.7 81.7,76 74,76 L34,76 C26.3,76 20,69.7 20,62 L20,46 C20,38.3 26.3,32 34,32 Z" />
+    <!-- Crisp white play triangle -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M46,43 L68,54 L46,65 Z" />
+</vector>
