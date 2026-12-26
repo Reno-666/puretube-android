@@ -93,7 +93,7 @@ dependencies {
     implementation("androidx.media3:media3-datasource-okhttp:$media3Version")
 
     // YouTube Extraction (Ad-free direct stream extraction)
-    implementation("com.github.teamnewpipe:NewPipeExtractor:v0.27.2")
+    implementation("com.github.TeamNewPipe:NewPipeExtractor:v0.27.2")
 
     // Networking & Image Loading
     implementation("com.squareup.okhttp3:okhttp:4.12.0")
